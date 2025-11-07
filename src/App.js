@@ -1,23 +1,30 @@
-import logo from './logo.svg';
-import './App.css';
+import { useState } from "react";
+import "./App.css";
 
 function App() {
+  const [progress, updateProgress] = useState(0);
+
+  const changeProgress = (value) => {
+    if (value < 0 || value > 100) return;
+    updateProgress(value);
+  };
+
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <input
+        type="number"
+        value={progress}
+        min="0"
+        max="100"
+        onChange={(e) => changeProgress(Number(e.target.value))}
+      />
+      <div className="progress-bar-container">
+        <div
+          className="progress-bar"
+          style={{ width: `${progress}%` }}
+        ></div>
+        <span className="progress-label">{progress}%</span>
+      </div>
     </div>
   );
 }
