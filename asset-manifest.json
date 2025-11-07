@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/progress-bar/static/css/main.3db88d70.css",
+    "main.js": "/progress-bar/static/js/main.5b9e5ae7.js",
+    "static/js/453.826fe973.chunk.js": "/progress-bar/static/js/453.826fe973.chunk.js",
+    "index.html": "/progress-bar/index.html",
+    "main.3db88d70.css.map": "/progress-bar/static/css/main.3db88d70.css.map",
+    "main.5b9e5ae7.js.map": "/progress-bar/static/js/main.5b9e5ae7.js.map",
+    "453.826fe973.chunk.js.map": "/progress-bar/static/js/453.826fe973.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3db88d70.css",
+    "static/js/main.5b9e5ae7.js"
+  ]
+}
